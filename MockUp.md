@@ -14,4 +14,3 @@ MockUp
 
 ![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/12388294_959408034139449_306366559_n.jpg?oh=ea65282b6cb3363aba70e422189df192&oe=5681A19A&__gda__=1451334535_0c99874cfa21305266b71d6f9fb659e2)
 
-![](http://s16.postimg.org/wntxwutn8/IMG_20151222_205334.jpg)
