@@ -1,6 +1,6 @@
 MockUp
 
-![](https://drive.google.com/a/geolab.edu.ge/file/d/0B7pzdEZIqhO3RUVwbHQ5LU54UWM/view?usp=sharing)
+![](http://postimg.org/image/aonj9ncsx/)
 
 ![](https://scontent-frt3-1.xx.fbcdn.net/hphotos-xlt1/v/t34.0-12/12421432_959408067472779_446603174_n.jpg?oh=5512b4952cf318e2cf2cd53282af101a&oe=56819922)
 
